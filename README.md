@@ -36,14 +36,6 @@ I'm **Seid Muhdin**, a **3rd year Computer Science student at Wollo University**
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| 📌 **Project One** | Short description of what it does | React, Node.js, MySQL |
-| 📌 **Project Two** | Short description of what it does | JavaScript, Tailwind CSS |
-| 📌 **Project Three** | Short description of what it does | Node.js, Express |
-
 <p align="center">
   <a href="https://github.com/seya-man-tech?tab=repositories">
     <img src="https://img.shields.io/badge/See%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
