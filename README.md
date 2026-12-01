@@ -52,12 +52,6 @@ I'm **Seid Muhdin**, a **3rd year Computer Science student at Wollo University**
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=seya-man-tech&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seya-man-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=seya-man-tech&theme=tokyonight&hide_border=true" alt="GitHub streak" />
